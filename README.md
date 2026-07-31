@@ -17,7 +17,7 @@
 
 Este recurso se distribuye de forma **100% gratuita** y con soporte oficial a través de nuestra tienda protegida. Haz clic en el botón de abajo para añadirlo a tu cuenta de CFX:
 
-[![Conseguir en Tebex](https://tienda.nexorastudio.me/)
+[Conseguir en Tebex](https://tienda.nexorastudio.me/)
 
 > 💡 **Nota:** Al adquirirlo de forma gratuita a través de Tebex, te aseguras de recibir actualizaciones automáticas y soporte técnico si lo necesitas.
 

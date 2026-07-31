@@ -19,6 +19,8 @@ Este recurso se distribuye de forma **100% gratuita** y con soporte oficial a tr
 
 [Conseguir en Tebex](https://tienda.nexorastudio.me/)
 
+[YouTube Video](https://www.youtube.com/watch?v=j8qoOaiUQ2E)
+
 > 💡 **Nota:** Al adquirirlo de forma gratuita a través de Tebex, te aseguras de recibir actualizaciones automáticas y soporte técnico si lo necesitas.
 
 ---
